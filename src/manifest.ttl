@@ -1,0 +1,33 @@
+@prefix lv2: <http://lv2plug.in/ns/lv2core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix doap: <http://usefulinc.com/ns/doap#> .
+
+<http://lv2basic.org/plugins/volume>
+    a lv2:Plugin ;
+    doap:name "LV2 Volume" ;
+    rdfs:label "LV2 Volume" ;
+    lv2:binary <volume.so> ;
+    lv2:port [
+        a lv2:InputPort, lv2:AudioPort ;
+        doap:name "Audio Input" ;
+        lv2:index 0 ;
+        lv2:symbol "input" ;
+        rdfs:label "Audio Input"
+    ] ;
+    lv2:port [
+        a lv2:OutputPort, lv2:AudioPort ;
+        doap:name "Audio Output" ;
+        lv2:index 1 ;
+        lv2:symbol "output" ;
+        rdfs:label "Audio Output"
+    ] ;
+    lv2:port [
+        a lv2:InputPort, lv2:ControlPort ;
+        doap:name "Volume" ;
+        lv2:index 2 ;
+        lv2:symbol "volume" ;
+        rdfs:label "Volume" ;
+        lv2:default 1.0 ;
+        lv2:minimum 0.0 ;
+        lv2:maximum 1.0
+    ] .

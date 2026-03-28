@@ -1,0 +1,14 @@
+# Build artifacts
+volume.lv2/
+
+# Local editor/project files
+.vscode/
+*.swp
+*~
+.DS_Store
+
+# Generated logs
+*.log
+
+# Temporary files
+*.tmp
